@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>conceptos CSS:tipografia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        body{
+            font-family:  "Bitcount Grid Double", system-ui;
+        
+        }
+        .fuente-ejemplo-1 {
+            font-family: 'Courier New', Courier, monospace;
+            font-style: italic;
+            /*cambio de estilo de fuente*/
+        }
+
+        .fuente-ejemplo-2 {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 24px;
+            /*unidad en px,evitar utilizar*/
+        }
+
+        .fuente-tam-px {
+            font-size: 16px;
+        }
+
+        .fuente-tam-em {
+            font-size: 1em;
+        }
+
+        .fuente-tam-em span {
+            font-size: 2em;
+            /*unidad relativa*/
+        }
+
+        .fuente-grosor {
+            font-weight: 100;
+        }
+
+        .fuente-inter-peque {
+            line-height: 1;
+        }
+
+        .fuente-inter-normal {
+            line-height: 1.6;
+        }
+
+        .fuente-inter-grande {
+            line-height: 2, 5;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Ejemplos de tipografia en CSS</h1>
+    </header>
+    <main>
+        <section>
+            <h2>tipo de fuento: font-family</h2>
+            <p class="fuente-ejemplo-1">
+                tipo de fuente
+            </p>
+            <p class="fuente-ejemplo-2">
+                tipo de fuente
+            </p>
+        </section>
+        <section>
+            <h2>tamaño de fuente</h2>
+            <p class="fuente-tam-px">texto en pixeles</p>
+            <p class="fuente-tam-em">texto en em <span>texto al doble</span></p>
+
+        </section>
+        <section>
+            <h2>fuente-grosor: font-weight</h2>
+            <p class="fuente-grosor"> el valor normal del grosor
+                de la fuente es 400. font-weight define el grosor-fuente
+                con un valor minimo de 100 y maximo de 900.
+
+            </p>
+        </section>
+        <section>
+            <h2>Altura de linea (interineado): line-height</h2>
+            <p class="fuente-inter-peque">interineado pequeño. Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                Cupiditate, aspernatur inventore. Magnam laudantium ipsum quis, quo eum excepturi ea necessitatibus
+                voluptates laboriosam reiciendis similique. Dolorem voluptates distinctio harum. Blanditiis, iure?</p>
+            <p class="fuente-inter-normal">interineado normal. Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                A dolor maiores sequi modi earum delectus doloremque laboriosam minus dolore cupiditate, ad assumenda
+                nulla facere similique est natus, cum deserunt fugiat.</p>
+            <p class="fuente-inter-grande">interineado Grande. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Praesentium suscipit quam sapiente, porro omnis maxime labore delectus incidunt a libero quos inventore,
+                exercitationem ad blanditiis, ipsa aliquid ea placeat sit?</p>
+        </section>
+    </main>
+</body>
+
+</html>
